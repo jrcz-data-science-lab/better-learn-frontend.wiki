@@ -10,12 +10,14 @@
 
 * # Approach
 ## User Requirements
+
 ### Must Have
-Frontend R1: Course entry integration - Add a "Generate Quiz" button on the Moodle course page (link to React frontend page).  
+
+Frontend R1: Course entry integration - Add a "Generate Quiz" button on the Learn course page (link to React frontend page).  
 Backend R2: Course entry integration - The external link must carry CourseID and User role/token. Backend validates and returns user permission and role for the course.  
 
-Frontend R3: File upload and parsing - Teacher side: provide file upload component, support PPTX files. Show upload progress.  
-Backend R4: File upload and parsing - Receive and save PPT file, return file_id.  
+Frontend R3: File upload and parsing - Teacher side: provide file upload component, support PPTX, PDF and DOCX files. Show upload progress.  
+Backend R4: File upload and parsing - Receive and save uploaded file, return file_id.  
 Backend R5: File upload and parsing - Use `python-pptx` to extract text from PPT.  
 Backend R6: File upload and parsing - Use OCR to recognize text in PPT images and merge into extracted results.  
 
@@ -45,7 +47,9 @@ Frontend R25: Statistics - Teacher UI allows selecting group to view comparison.
 Frontend R26: Multi-language - All UI text supports English (default for MVP).  
 Frontend R27: Multi-language - Prepare interface for language switch (future Dutch support).  
 
-### Should Have
+---
+
+## Should Have
 
 Frontend R28: Code and formula support - Teacher and student side both support code highlight.  
 Frontend R29: Code and formula support - Support LaTeX formula rendering (MathJax).  
@@ -60,7 +64,9 @@ Frontend R34: Statistics visualization - Question detail view shows option distr
 Frontend R35: Student experience - Support student to mark “review later” on questions.  
 Frontend R36: Student experience - Support saving answer progress without submission.  
 
-### Could Have
+---
+
+## Could Have
 
 Backend R37: Advanced question types - Support short answer questions (store answers, no auto grading yet).  
 Frontend R38: Advanced question types - Teacher can create short answer questions, student can submit text answers.  
@@ -75,7 +81,6 @@ Frontend R43: Generation strategy - Teacher UI allows setting question number an
 Frontend R44: Multi-language - Add Dutch UI translation, support English/Dutch switch.  
 
 Backend R45: Question bank extension - Support cross-course question bank (by department or university-wide).  
-
 
 * # Deliverables
 
